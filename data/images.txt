@@ -1,0 +1,3 @@
+file:data/landscape.png results/07/landscape.png
+file:data/night.png results/07/night.png
+file:data/forest.png results/07/forest.png
